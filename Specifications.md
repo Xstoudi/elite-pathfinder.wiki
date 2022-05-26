@@ -10,3 +10,5 @@ I choosed to create a small pathfinder for the game Elite Dangerous. The main go
 # Limitations
 * Given the size of the galaxy in Elite Dangerous, the scope of the project will limitate to the human bubble (systems with population > 0)
 * Given the unavailability of public bodies data due to it's size, we can't handle fuel management.
+
+Given those two limitations, it's pretty obvious that the goal is not to be used in-game as the game is just a contextual scenario for this project.
